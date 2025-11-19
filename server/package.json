@@ -1,5 +1,5 @@
 {
-  "name": "phonepi-mcp",
+  "name": "@iflow-mcp/phonepi-mcp",
   "version": "1.0.29",
   "description": "PhonePi MCP - CLI tool for phone control via WebSocket",
   "main": "dist/index.js",
